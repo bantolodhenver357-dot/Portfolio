@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Dhenver Jhon Bantolo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16325c"/>
+      <stop offset="55%" stop-color="#0d2242"/>
+      <stop offset="100%" stop-color="#071830"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b9cff"/>
+      <stop offset="100%" stop-color="#2f6fd0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="60%">
+      <stop offset="0%" stop-color="#5b9cff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5b9cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="140" r="190" fill="url(#glow)"/>
+
+  <g opacity="0.18" stroke="#ffffff" stroke-width="1">
+    <path d="M0 100 H400 M0 200 H400 M0 300 H400 M100 0 V400 M200 0 V400 M300 0 V400"/>
+  </g>
+
+  <!-- Shoulders -->
+  <path d="M70 400c0-74 58-118 130-118s130 44 130 118z" fill="#1d3d6b"/>
+  <path d="M70 400c0-74 58-118 130-118s130 44 130 118z" fill="none" stroke="url(#ring)" stroke-width="2" opacity="0.5"/>
+
+  <!-- Collar -->
+  <path d="M160 288l40 34 40-34 12 8-24 44h-56l-24-44z" fill="#0b1b33"/>
+
+  <!-- Head -->
+  <circle cx="200" cy="196" r="76" fill="#e8b48f"/>
+  <path d="M124 196a76 76 0 0 1 152 0v-18a76 76 0 0 0-152 0z" fill="#12355e" opacity="0.15"/>
+
+  <!-- Hair -->
+  <path d="M122 188c-4-58 32-92 78-92s82 34 78 92c-4-30-18-44-34-50-22 10-62 12-86 2-22 8-34 26-36 48z" fill="#0a1526"/>
+
+  <!-- Face details -->
+  <circle cx="176" cy="196" r="5.5" fill="#0a1526"/>
+  <circle cx="224" cy="196" r="5.5" fill="#0a1526"/>
+  <path d="M186 232c8 8 20 8 28 0" fill="none" stroke="#a8603f" stroke-width="5" stroke-linecap="round"/>
+
+  <circle cx="200" cy="200" r="196" fill="none" stroke="url(#ring)" stroke-width="3" opacity="0.55"/>
+</svg>
